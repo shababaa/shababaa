@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi👋 I'm Simon
 
 <!--
 **shababaa/shababaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+A bit about me:
+
+- Engineering @ University of Waterloo
+- I enjoy learning ML and building cool models
+- I love reading fantasy novels
+  <img src="images/stormlight.jpg" height="65" align="middle">
+  <img src="images/lotr" height="65" align="middle">
+  <img src="images/redrising.jpg" height="65" align="middle">
