@@ -1,28 +1,23 @@
-## Hi👋 I'm Simon
+# <img src="horizon.svg" width="100%" alt="Hey, I’m Simon.">
 
-<!--
-**shababaa/shababaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study engineering at the **University of Waterloo** and build machine learning models in my spare time.
 
-Here are some ideas to get you started:
+### Currently building · [ChalkTrace](https://github.com/shababaa/ChalkTrace)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-A bit about me:
+I’m building a way to search lecture recordings on your own computer. The goal is to type in a concept and jump straight to the moment your professor works it out on the board.
 
-- Engineering @ University of Waterloo
-- I enjoy learning ML and building cool models
-- I love reading fantasy novels
-  <img src="stormlight.jpg" height="150" align="middle">
-  <img src="lotr.jpg" height="150" align="middle">
-  <img src="redrising.jpg" height="150" align="middle">
-- I'm an avid volleyball, soccer, and league of legends player (Masters 530lp)
+### On my bookshelf
 
-# Currently building
-<a href="github.com/shababaa/chalktrace">ChalkTrace</a> 
+<p align="center">
+  <img src="stormlight.jpg" width="24%" alt="The Stormlight Archive by Brandon Sanderson">
+  &nbsp;
+  <img src="lotr.jpg" width="24%" alt="The Lord of the Rings by J. R. R. Tolkien">
+  &nbsp;
+  <img src="redrising.jpg" width="24%" alt="Red Rising by Pierce Brown">
+</p>
+
+I’ve read *The Stormlight Archive*, *The Lord of the Rings*, and *Red Rising*. One of those made it into my League of Legends name.
+
+### [Kaladin#gomu on OP.GG ↗](https://op.gg/lol/summoners/na/Kaladin-gomu)
+
+**Kaladin** comes from *Stormlight*. **gomu** is a nod to Luffy because I love *One Piece*. When I’m away from the screen, you’ll usually find me playing volleyball or soccer.
