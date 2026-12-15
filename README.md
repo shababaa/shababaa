@@ -21,3 +21,9 @@ I’ve read *The Stormlight Archive*, *The Lord of the Rings*, and *Red Rising*.
 ### [Kaladin#gomu on OP.GG ↗](https://op.gg/lol/summoners/na/Kaladin-gomu)
 
 **Kaladin** comes from *Stormlight*. **gomu** is a nod to Luffy because I love *One Piece*. When I’m away from the screen, you’ll usually find me playing volleyball or soccer.
+
+### 🔗 Links
+
+- 🌐 Website: https://simonakhter.com
+- 💼 LinkedIn: https://www.linkedin.com/in/simonakhter
+- 📧 Email: s23akhte@uwaterloo.ca
