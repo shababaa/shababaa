@@ -22,3 +22,7 @@ A bit about me:
   <img src="stormlight.jpg" height="150" align="middle">
   <img src="lotr.jpg" height="150" align="middle">
   <img src="redrising.jpg" height="150" align="middle">
+- I'm an avid volleyball, soccer, and league of legends player (Masters 530lp)
+
+# Currently building
+<a href="github.com/shababaa/chalktrace">ChalkTrace</a> 
