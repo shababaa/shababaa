@@ -19,6 +19,6 @@ A bit about me:
 - Engineering @ University of Waterloo
 - I enjoy learning ML and building cool models
 - I love reading fantasy novels
-  <img src="stormlight.jpg" height="65" align="middle">
-  <img src="lotr.jpg" height="65" align="middle">
-  <img src="redrising.jpg" height="65" align="middle">
+  <img src="stormlight.jpg" height="150" align="middle">
+  <img src="lotr.jpg" height="150" align="middle">
+  <img src="redrising.jpg" height="150" align="middle">
